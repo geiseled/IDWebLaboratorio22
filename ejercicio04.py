@@ -25,4 +25,3 @@ if respuesta.status_code == 200:
 else:
     print("Error al consultar la PokeAPI")
     print("Codigo de estado:", respuesta.status_code)
-
